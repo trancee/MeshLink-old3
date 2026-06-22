@@ -37,7 +37,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       # Set up JDK for java-kotlin compilation and for JNI headers used by c-cpp
       - name: Set up JDK 21
